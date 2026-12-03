@@ -1064,12 +1064,10 @@ function setLang(l){
   greet(l);
   bindPatwari();
 }
-function numerals(l){
-  const D='०१२३४५६७८९';
+function numerals(){
   document.querySelectorAll('.crow').forEach(b=>{
     const el=b.querySelector('.cp'); if(!el) return;
-    const latin=b.dataset.num;
-    el.textContent = (l==='en' ? latin : latin.replace(/[0-9]/g, d=>D[+d]));
+    el.textContent = b.dataset.num;
   });
 }
 try{
@@ -1133,7 +1131,7 @@ document.querySelectorAll('.crow').forEach(b=>{
 function triggerPatwari(){
   toast(LANG==='en'
     ? '✨ Secret Unlocked: Friends & family fondly call him "Patwari"! 😄✨'
-    : '✨ गुप्त सूचना: दोस्त और परिवार इन्हें प्यार से "पटवारी जी" बुलाते हैं! 😄✨', 3800);
+    : '✨ गुप्त सूचना: दोस्त और परिवार इन्हें प्यार से "पटवारी" बुलाते हैं! 😄✨', 3800);
   burst();
 }
 function bindPatwari(){
@@ -1265,8 +1263,8 @@ function tick(){
     if(!fired){fired=true;burst();}
     return;
   }
-  const s=Math.floor(diff/1000), en=document.body.classList.contains('en');
-  const f=v=>en?String(v):dv(v);
+  const s=Math.floor(diff/1000);
+  const f=v=>String(v);
   setNum(dd,f(Math.floor(s/86400)));
   setNum(hh,f(pad(Math.floor(s%86400/3600))));
   setNum(mm,f(pad(Math.floor(s%3600/60))));
@@ -1515,7 +1513,7 @@ dholBtn.addEventListener('click',()=>{
   if(dholTaps===3){
     toast(LANG==='en'
       ? '🥁 The dhol is rolling for Patwari’s Barat! 🕺'
-      : '🥁 पटवारी जी की बारात में ढोल बज रहा है! 🕺', 3200);
+      : '🥁 पटवारी की बारात में ढोल बज रहा है! 🕺', 3200);
   }
   try{
     if(!audioCtx()) throw 0;
