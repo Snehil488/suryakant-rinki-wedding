@@ -555,6 +555,27 @@ body.en .scratch .under .big{font-family:'Cormorant Garamond',serif;font-weight:
 #dholBtn.hit{animation:shake .32s ease}
 @keyframes shake{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-7deg) scale(1.06)}75%{transform:rotate(7deg) scale(1.06)}}
 .dhol .hint{font-size:15px;color:#e0c49c}
+/* ---------- shagun modal ---------- */
+#shagunModal{position:fixed;inset:0;z-index:110;display:none;place-items:center;padding:20px;
+  background:rgba(30,5,10,.68);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#shagunModal.open{display:grid}
+.sbox{background:linear-gradient(180deg,#fffdf8,#fdf6e9);border:1.5px solid var(--gold);
+  border-radius:22px;max-width:400px;width:100%;padding:26px 22px;text-align:center;
+  box-shadow:var(--sh-lg);position:relative;color:var(--ink)}
+.sbox .sclose{position:absolute;top:12px;right:14px;border:0;background:none;font-size:22px;
+  color:var(--muted);cursor:pointer;line-height:1;padding:4px 8px}
+.sbox h3{font-family:'Rozha One',serif;font-weight:400;font-size:26px;color:var(--maroon)}
+body.en .sbox h3{font-family:'Cormorant Garamond',serif;font-weight:700}
+.sbox .ssub{font-size:14px;color:var(--muted);margin-top:6px}
+.samts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.samt{border:1.3px solid var(--gold-l);background:#fff;color:var(--maroon);border-radius:999px;
+  padding:6px 14px;font-family:'Mukta',sans-serif;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
+.samt.on,.samt:hover{background:var(--maroon);color:var(--gold-l);border-color:var(--maroon)}
+.supi{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#fffaf0;border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;margin:14px 0 18px}
+.supi span{font-family:'Mukta',sans-serif;font-weight:700;font-size:15px;color:var(--rose)}
+.supi button{border:0;background:var(--maroon);color:var(--gold-l);border-radius:999px;
+  padding:5px 13px;font-size:12.5px;font-family:'Mukta',sans-serif;font-weight:600;cursor:pointer}
 </style>
 <noscript><style>
   #door,#doorMid{display:none!important}
@@ -563,6 +584,27 @@ body.en .scratch .under .big{font-family:'Cormorant Garamond',serif;font-weight:
   #petals,#confetti,#bloom,#music,#waFab,.scrollhint,#rail,#vine{display:none!important}
   .scratch canvas{display:none!important}
   #cd{display:none!important}
+/* ---------- shagun modal ---------- */
+#shagunModal{position:fixed;inset:0;z-index:110;display:none;place-items:center;padding:20px;
+  background:rgba(30,5,10,.68);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#shagunModal.open{display:grid}
+.sbox{background:linear-gradient(180deg,#fffdf8,#fdf6e9);border:1.5px solid var(--gold);
+  border-radius:22px;max-width:400px;width:100%;padding:26px 22px;text-align:center;
+  box-shadow:var(--sh-lg);position:relative;color:var(--ink)}
+.sbox .sclose{position:absolute;top:12px;right:14px;border:0;background:none;font-size:22px;
+  color:var(--muted);cursor:pointer;line-height:1;padding:4px 8px}
+.sbox h3{font-family:'Rozha One',serif;font-weight:400;font-size:26px;color:var(--maroon)}
+body.en .sbox h3{font-family:'Cormorant Garamond',serif;font-weight:700}
+.sbox .ssub{font-size:14px;color:var(--muted);margin-top:6px}
+.samts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.samt{border:1.3px solid var(--gold-l);background:#fff;color:var(--maroon);border-radius:999px;
+  padding:6px 14px;font-family:'Mukta',sans-serif;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
+.samt.on,.samt:hover{background:var(--maroon);color:var(--gold-l);border-color:var(--maroon)}
+.supi{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#fffaf0;border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;margin:14px 0 18px}
+.supi span{font-family:'Mukta',sans-serif;font-weight:700;font-size:15px;color:var(--rose)}
+.supi button{border:0;background:var(--maroon);color:var(--gold-l);border-radius:999px;
+  padding:5px 13px;font-size:12.5px;font-family:'Mukta',sans-serif;font-weight:600;cursor:pointer}
 </style></noscript>
 </head>
 <body>
@@ -1029,6 +1071,7 @@ body.en .scratch .under .big{font-family:'Cormorant Garamond',serif;font-weight:
            href="https://api.whatsapp.com/send?phone=918602381041&amp;text=%E0%A4%AC%E0%A4%A7%E0%A4%BE%E0%A4%88%20%E0%A4%B9%E0%A5%8B!%20%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%95%E0%A5%80%20%E0%A4%95%E0%A5%8B%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%95%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%95%20%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%81%20%F0%9F%99%8F%E2%9C%A8"
            data-hi="🙏 शुभकामनाएँ भेजें" data-en="🙏 Send Blessings">🙏 शुभकामनाएँ भेजें</a>
         <button class="btn" id="showerBtn" data-hi="🌸 पुष्प वर्षा करें" data-en="🌸 Shower Petals">🌸 पुष्प वर्षा करें</button>
+        <button class="btn solid" id="shagunBtn" data-hi="🎁 शगुन भेजें" data-en="🎁 Send Shagun">🎁 शगुन भेजें</button>
       </div>
     </div>
   </section>
@@ -1051,6 +1094,26 @@ body.en .scratch .under .big{font-family:'Cormorant Garamond',serif;font-weight:
     d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7.59.26 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
 </button>
 <div id="toast" role="status" aria-live="polite"></div>
+<div id="shagunModal" role="dialog" aria-modal="true" aria-labelledby="shagunTitle">
+  <div class="sbox">
+    <button type="button" class="sclose" id="shagunClose" aria-label="Close">×</button>
+    <h3 id="shagunTitle" data-hi="🎁 शगुन एवं आशीर्वाद" data-en="🎁 Send Shagun">🎁 शगुन एवं आशीर्वाद</h3>
+    <p class="ssub" data-hi="राशि चुनें या UPI आईडी कॉपी करें" data-en="Choose an amount or copy UPI ID">राशि चुनें या UPI आईडी कॉपी करें</p>
+    <div class="samts">
+      <button type="button" class="samt" data-a="101">₹101</button>
+      <button type="button" class="samt" data-a="251">₹251</button>
+      <button type="button" class="samt on" data-a="501">₹501</button>
+      <button type="button" class="samt" data-a="1101">₹1101</button>
+      <button type="button" class="samt" data-a="" data-hi="अन्य" data-en="Custom">अन्य</button>
+    </div>
+    <div class="supi">
+      <span>snehilsingh488@ybl</span>
+      <button type="button" id="copyUpiBtn" data-hi="कॉपी करें" data-en="Copy">कॉपी करें</button>
+    </div>
+    <a class="btn solid" id="upiPayLink" href="upi://pay?pa=snehilsingh488@ybl&amp;pn=Suryakant%20Kanwar&amp;am=501&amp;tn=Wedding%20Shagun&amp;cu=INR"
+       data-hi="UPI ऐप से भेजें" data-en="Open UPI App">UPI ऐप से भेजें</a>
+  </div>
+</div>
 <audio id="aud" loop preload="auto"><source src="music.mp3" type="audio/mpeg"></audio>
 
 <script>
@@ -1474,6 +1537,39 @@ if(showerBtn) showerBtn.addEventListener('click',()=>{
   for(let i=0;i<24;i++) setTimeout(()=>petal(),i*70);
   burst();
 });
+
+/* ======================= shagun (UPI) ======================= */
+(function(){
+  const modal=document.getElementById('shagunModal');
+  const openBtn=document.getElementById('shagunBtn');
+  const closeBtn=document.getElementById('shagunClose');
+  const payLink=document.getElementById('upiPayLink');
+  const copyBtn=document.getElementById('copyUpiBtn');
+  if(!modal||!openBtn) return;
+  let amt='501';
+  function syncUpi(){
+    payLink.href='upi://pay?pa=snehilsingh488@ybl&pn=Suryakant%20Kanwar&tn=Wedding%20Shagun&cu=INR'+(amt?'&am='+amt:'');
+  }
+  openBtn.addEventListener('click',()=>{
+    modal.classList.add('open');
+    location.href=payLink.href;
+  });
+  closeBtn.addEventListener('click',()=>modal.classList.remove('open'));
+  modal.addEventListener('click',e=>{ if(e.target===modal) modal.classList.remove('open'); });
+  modal.querySelectorAll('.samt').forEach(b=>{
+    b.addEventListener('click',()=>{
+      modal.querySelectorAll('.samt').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on');
+      amt=b.dataset.a||'';
+      syncUpi();
+    });
+  });
+  copyBtn.addEventListener('click',()=>{
+    copyText('snehilsingh488@ybl').then(()=>{
+      toast(LANG==='en' ? 'UPI ID copied ✓' : 'UPI आईडी कॉपी हो गई ✓');
+    });
+  });
+})();
 
 /* ======================= music (plays by default at soothing low volume) ======================= */
 const aud=document.getElementById('aud'), mbtn=document.getElementById('music');
