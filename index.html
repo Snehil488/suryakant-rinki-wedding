@@ -567,12 +567,11 @@ body.en .scratch .under .big{font-family:'Cormorant Garamond',serif;font-weight:
 .sbox h3{font-family:'Rozha One',serif;font-weight:400;font-size:26px;color:var(--maroon)}
 body.en .sbox h3{font-family:'Cormorant Garamond',serif;font-weight:700}
 .sbox .ssub{font-size:14px;color:var(--muted);margin-top:6px}
-.samts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
-.samt{border:1.3px solid var(--gold-l);background:#fff;color:var(--maroon);border-radius:999px;
-  padding:6px 14px;font-family:'Mukta',sans-serif;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
-.samt.on,.samt:hover{background:var(--maroon);color:var(--gold-l);border-color:var(--maroon)}
+.sqr{width:190px;height:190px;margin:14px auto 12px;border-radius:14px;padding:8px;
+  background:#fff;border:1.4px solid var(--gold-l);box-shadow:0 8px 22px rgba(78,13,25,.1)}
+.sqr img{width:100%;height:100%;display:block;border-radius:8px}
 .supi{display:flex;align-items:center;justify-content:space-between;gap:10px;
-  background:#fffaf0;border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;margin:14px 0 18px}
+  background:#fffaf0;border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;margin:12px 0 16px}
 .supi span{font-family:'Mukta',sans-serif;font-weight:700;font-size:15px;color:var(--rose)}
 .supi button{border:0;background:var(--maroon);color:var(--gold-l);border-radius:999px;
   padding:5px 13px;font-size:12.5px;font-family:'Mukta',sans-serif;font-weight:600;cursor:pointer}
@@ -596,12 +595,11 @@ body.en .sbox h3{font-family:'Cormorant Garamond',serif;font-weight:700}
 .sbox h3{font-family:'Rozha One',serif;font-weight:400;font-size:26px;color:var(--maroon)}
 body.en .sbox h3{font-family:'Cormorant Garamond',serif;font-weight:700}
 .sbox .ssub{font-size:14px;color:var(--muted);margin-top:6px}
-.samts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
-.samt{border:1.3px solid var(--gold-l);background:#fff;color:var(--maroon);border-radius:999px;
-  padding:6px 14px;font-family:'Mukta',sans-serif;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
-.samt.on,.samt:hover{background:var(--maroon);color:var(--gold-l);border-color:var(--maroon)}
+.sqr{width:190px;height:190px;margin:14px auto 12px;border-radius:14px;padding:8px;
+  background:#fff;border:1.4px solid var(--gold-l);box-shadow:0 8px 22px rgba(78,13,25,.1)}
+.sqr img{width:100%;height:100%;display:block;border-radius:8px}
 .supi{display:flex;align-items:center;justify-content:space-between;gap:10px;
-  background:#fffaf0;border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;margin:14px 0 18px}
+  background:#fffaf0;border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;margin:12px 0 16px}
 .supi span{font-family:'Mukta',sans-serif;font-weight:700;font-size:15px;color:var(--rose)}
 .supi button{border:0;background:var(--maroon);color:var(--gold-l);border-radius:999px;
   padding:5px 13px;font-size:12.5px;font-family:'Mukta',sans-serif;font-weight:600;cursor:pointer}
@@ -1098,20 +1096,17 @@ body.en .sbox h3{font-family:'Cormorant Garamond',serif;font-weight:700}
   <div class="sbox">
     <button type="button" class="sclose" id="shagunClose" aria-label="Close">×</button>
     <h3 id="shagunTitle" data-hi="🎁 शगुन एवं आशीर्वाद" data-en="🎁 Send Shagun">🎁 शगुन एवं आशीर्वाद</h3>
-    <p class="ssub" data-hi="राशि चुनें या UPI आईडी कॉपी करें" data-en="Choose an amount or copy UPI ID">राशि चुनें या UPI आईडी कॉपी करें</p>
-    <div class="samts">
-      <button type="button" class="samt" data-a="101">₹101</button>
-      <button type="button" class="samt" data-a="251">₹251</button>
-      <button type="button" class="samt on" data-a="501">₹501</button>
-      <button type="button" class="samt" data-a="1101">₹1101</button>
-      <button type="button" class="samt" data-a="" data-hi="अन्य" data-en="Custom">अन्य</button>
+    <p class="ssub" data-hi="QR कोड स्कैन करें या UPI आईडी कॉपी करके किसी भी ऐप से भेजें" data-en="Scan QR or copy UPI ID to send via any UPI app">QR कोड स्कैन करें या UPI आईडी कॉपी करके किसी भी ऐप से भेजें</p>
+    <div class="sqr">
+      <img src="img/upi-qr.png" width="400" height="400" alt="UPI QR Code">
     </div>
-    <div class="supi">
-      <span>snehilsingh488@ybl</span>
-      <button type="button" id="copyUpiBtn" data-hi="कॉपी करें" data-en="Copy">कॉपी करें</button>
+    <div class="btns" style="justify-content:center;margin-top:6px">
+      <a class="btn solid" href="img/upi-qr.png" download="Suryakant-Rinki-Shagun-QR.png"
+         data-hi="⬇ QR सेव करें" data-en="⬇ Save QR">⬇ QR सेव करें</a>
+      <button type="button" class="btn" id="copyUpiBtn" data-hi="📋 UPI आईडी कॉपी करें" data-en="📋 Copy UPI ID">📋 UPI आईडी कॉपी करें</button>
+      <a class="btn" id="upiPayLink" href="upi://pay?pa=snehilsingh488@ybl&amp;pn=Suryakant%20Kanwar&amp;cu=INR"
+         data-hi="UPI ऐप खोलें" data-en="Open UPI App">UPI ऐप खोलें</a>
     </div>
-    <a class="btn solid" id="upiPayLink" href="upi://pay?pa=snehilsingh488@ybl&amp;pn=Suryakant%20Kanwar&amp;am=501&amp;tn=Wedding%20Shagun&amp;cu=INR"
-       data-hi="UPI ऐप से भेजें" data-en="Open UPI App">UPI ऐप से भेजें</a>
   </div>
 </div>
 <audio id="aud" loop preload="auto"><source src="music.mp3" type="audio/mpeg"></audio>
@@ -1543,27 +1538,11 @@ if(showerBtn) showerBtn.addEventListener('click',()=>{
   const modal=document.getElementById('shagunModal');
   const openBtn=document.getElementById('shagunBtn');
   const closeBtn=document.getElementById('shagunClose');
-  const payLink=document.getElementById('upiPayLink');
   const copyBtn=document.getElementById('copyUpiBtn');
   if(!modal||!openBtn) return;
-  let amt='501';
-  function syncUpi(){
-    payLink.href='upi://pay?pa=snehilsingh488@ybl&pn=Suryakant%20Kanwar&tn=Wedding%20Shagun&cu=INR'+(amt?'&am='+amt:'');
-  }
-  openBtn.addEventListener('click',()=>{
-    modal.classList.add('open');
-    location.href=payLink.href;
-  });
+  openBtn.addEventListener('click',()=>modal.classList.add('open'));
   closeBtn.addEventListener('click',()=>modal.classList.remove('open'));
   modal.addEventListener('click',e=>{ if(e.target===modal) modal.classList.remove('open'); });
-  modal.querySelectorAll('.samt').forEach(b=>{
-    b.addEventListener('click',()=>{
-      modal.querySelectorAll('.samt').forEach(x=>x.classList.remove('on'));
-      b.classList.add('on');
-      amt=b.dataset.a||'';
-      syncUpi();
-    });
-  });
   copyBtn.addEventListener('click',()=>{
     copyText('snehilsingh488@ybl').then(()=>{
       toast(LANG==='en' ? 'UPI ID copied ✓' : 'UPI आईडी कॉपी हो गई ✓');
